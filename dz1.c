@@ -44,6 +44,7 @@ void outp(float **matrix, int n, int k){
 }
 
 int main(){
+    srand(time(0));
     int n, m, k;
     printf("Введите n, m, k: ");
     scanf("%d %d %d", &n, &m, &k);
@@ -65,4 +66,5 @@ int main(){
     freeMemory(matrixA, n); freeMemory(matrixB, m); freeMemory(output, n);
     free(matrixA); free(matrixB); free(output);
     return 0;
+
 }
