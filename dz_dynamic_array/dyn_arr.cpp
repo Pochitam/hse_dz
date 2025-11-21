@@ -202,8 +202,8 @@ void DynamicArray::increase_capacity(std::int64_t newCap){
 }
 
 void DynamicArray::decrease_capacity(std::int64_t newCap){
-  if (newCap>capacity){
-    throw std::invalid_argument("new capacity exceed old capacity");
+  if (newCap>=capacity){
+    throw std::invalid_argument("new capacity exceed old capacity or matches");
   }
   float* tempArray = new float[newCap];
   if (size>newCap){
